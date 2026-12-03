@@ -59,15 +59,17 @@ class Reader:
             handle.remove()
         return features
 
-    def cached(self, features, texts):
+    def final_hidden(self, features, texts):
         states = [features[s] for s in texts]
         hidden = torch.nn.utils.rnn.pad_sequence(states, batch_first=True)
         length = hidden.shape[1]
         mask = torch.full((length, length), torch.finfo(hidden.dtype).min).triu(1)
         final = self.block(hidden, attention_mask=mask[None, None])
         ends = [len(x)-1 for x in states]
-        last = self.lm.model.norm(final[torch.arange(len(ends)), ends])
-        return F.linear(last, self.output)
+        return self.lm.model.norm(final[torch.arange(len(ends)), ends])
+
+    def cached(self, features, texts):
+        return F.linear(self.final_hidden(features, texts), self.output)
 
     @torch.no_grad()
     def check_native(self, features, texts):

@@ -111,10 +111,46 @@ def transfer(table, out):
     plt.close(fig)
 
 
+def composition_curves(summary):
+    with summary.open(newline="") as stream:
+        rows = [r for r in csv.DictReader(stream) if r["stage"] == "161186"]
+    fig, axes = plt.subplots(1, 2, figsize=(8.4, 4.1), sharey=True)
+    fig.subplots_adjust(left=.1, right=.98, bottom=.21, top=.72, wspace=.12)
+    fig.suptitle("When familiar words appear in a held-out combination", x=.05, y=.97,
+                 ha="left", fontsize=15, fontweight="bold", color=SLATE)
+    for fold, ax in enumerate(axes):
+        for field, label, color, marker in (
+            ("seen_conflict_correct", "Seen combinations", "#116C86", "o"),
+            ("unseen_conflict_correct", "Held-out combinations", "#A54F0C", "s"),
+        ):
+            values = []
+            for n in UPDATES:
+                group = [r for r in rows if int(r["fold"]) == fold and int(r["update"]) == n]
+                if len(group) != 2 or {int(r["seed"]) for r in group} != {17, 47}:
+                    raise ValueError(f"Incomplete composition summary at fold {fold}, update {n}")
+                counts = [int(r[field]) for r in group]
+                values.append((min(counts), mean(counts), max(counts)))
+            low, center, high = zip(*values)
+            ax.fill_between(UPDATES, low, high, color=color, alpha=.15, linewidth=0)
+            ax.plot(UPDATES, center, color=color, marker=marker, markersize=4, label=label)
+        ax.set_title(f"Mirror split {fold}", loc="left", fontsize=11)
+        ax.set(xlabel="Fine-tuning updates", xticks=(0, 16, 32, 64, 128),
+               yticks=(0, 8, 16, 24, 32), ylim=(-1.5, 33.5))
+        ax.grid(axis="y", color=GRID)
+        ax.spines[["right", "top"]].set_visible(False)
+    axes[0].set_ylabel("Conflict items correct (of 32)")
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(.04, .90),
+               ncol=2, frameon=False)
+    fig.text(.05, .035, "Late checkpoint. Points are means of two training orders. Shading spans those two orders.",
+             fontsize=9)
+    fig.savefig(summary.parent / "learning-curves.png", dpi=180, facecolor="white")
+    plt.close(fig)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path("results"),
-                        help="Directory containing summary.csv and receiving both figures.")
+                        help="Results directory containing the verified summaries.")
     out = parser.parse_args().out
     table = read_summary(out / "summary.csv")
     plt.rcParams.update({"font.family": "DejaVu Sans", "axes.labelcolor": SLATE,
@@ -122,6 +158,9 @@ def main():
                          "text.color": SLATE})
     learning_curves(table, out)
     transfer(table, out)
+    composition = out / "composition/summary.csv"
+    if composition.is_file():
+        composition_curves(composition)
 
 
 if __name__ == "__main__":

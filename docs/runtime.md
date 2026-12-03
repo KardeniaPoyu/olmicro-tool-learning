@@ -11,3 +11,7 @@
 机器为 Xeon Silver 4210R、8 vCPU、15.6 GiB 内存。模型进程使用 CPU FP32，两条 PyTorch 内部计算线程，nice 15，空闲 I/O 优先级。软件包版本见 [requirements.lock](../requirements.lock)。权重与分词器校验值见 [checkpoints.json](checkpoints.json)。
 
 追加测试四条轨迹共用一次缓存。缓存耗时 4.1 分钟，各分支训练、评估及末次校验的记录时长之和为 3.4 分钟。追加测试的进程 RSS 峰值为 1.96 GiB。独立原生重演耗时 2.2 分钟。
+
+高分复核在同一台 LA 主机上串行复跑两条混合监督轨迹，实际缓存 1,168 条唯一输入耗时 355.7 秒。两个顺序的训练及读出分别用时 53.6 和 87.3 秒，进程峰值 RSS 为 1.96 GiB。每个顺序在五种格式各抽一条，用官方无填充完整前向逐词表 logit 校验。十次中最大的绝对差为 0.000019，每次首词一致。[顺序 17](../results/saturation/mixed-17.meta.json) · [顺序 47](../results/saturation/mixed-47.meta.json)
+
+两折组合留出共用 768 个唯一输入，冻结层缓存耗时 388.4 秒。四条轨迹的训练及评估各用 45.3 至 51.2 秒，进程峰值 RSS 约 1.96 GiB。完成了晚期的六个预定测点。[完整计数及扩展判决](../results/composition/verification.json)

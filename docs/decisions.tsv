@@ -8,3 +8,8 @@ counterexample	在追加模型运行前加入同色回包。仅凭“问历史�
 result	主实验18条轨迹通过复算。早期阅读损失消融平均为负；同一预训练轨迹在原模板的优势复现，问法改写迁移未过门槛。	../results/verification.json
 result	切换字段的等预算对照达到事先固定的门槛。两个顺序在十六种完整条件下，固定目标均0/32、混合目标均32/32。	../results/roles/verification.json
 release	官方无缓存前向重演两臂各8次更新；最终离线文章在390px和1280px的Chromium中逐格检查108组记录；解包后重建两套结果表。	../results/native-replay.json
+audit-design	核查满分的规范化提示交集；在运行新迁移对照前冻结新箱号、五种输入条件、问题对调与全词表首词计分。	saturation-protocol.md
+audit-overlap	原32箱共512条原文，不含训练箱号；混合训练已见去除箱号后的全部32种提示。训练标签查表逐项重现两顺序和两分支的选择。	../results/saturation/template-audit.json
+audit-decoding	同权重熟悉格式二选一均128/128，全词表首词仅26和22；换字段名后二选一逐箱十六项全对均为0/8。	../results/saturation/summary.csv
+audit-holdout	另从相同初始化训练镜像两折，控制词汇并扣下提示组合；事先按未见冲突得分设定是否继续跑早中期的门槛。	composition-protocol.md
+holdout-result	四条晚期轨迹异色回包均为已见32/32、未见0/32，不满足跨阶段扩展门槛。下一轮优先在一个工具上补少量反例，验收另一工具的未见组合。	../results/composition/verification.json

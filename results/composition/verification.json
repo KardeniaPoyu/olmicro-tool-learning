@@ -1,0 +1,177 @@
+{
+  "status": "verified",
+  "protocol": "61b12e69bfec5d241e2b9c2c8120410ea371672d64381ee70fd6e60b916afdd5",
+  "stages": [
+    161186
+  ],
+  "seeds": [
+    17,
+    47
+  ],
+  "folds": [
+    0,
+    1
+  ],
+  "updates": [
+    0,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "boxes": 8,
+  "probes": 3072,
+  "templates_per_fold": {
+    "seen": 16,
+    "unseen": 16
+  },
+  "passes_extension_gate": false,
+  "seen_conflict_minimum": 28,
+  "unseen_conflict_minimum": 24,
+  "denominator": 32,
+  "late_endpoints": [
+    {
+      "seed": 17,
+      "fold": 0,
+      "seen_conflict_correct": 32,
+      "unseen_conflict_correct": 0,
+      "seen_equal_correct": 32,
+      "unseen_equal_correct": 32,
+      "seen_all8": 8,
+      "unseen_all8": 0,
+      "all16": 0
+    },
+    {
+      "seed": 17,
+      "fold": 1,
+      "seen_conflict_correct": 32,
+      "unseen_conflict_correct": 0,
+      "seen_equal_correct": 32,
+      "unseen_equal_correct": 32,
+      "seen_all8": 8,
+      "unseen_all8": 0,
+      "all16": 0
+    },
+    {
+      "seed": 47,
+      "fold": 0,
+      "seen_conflict_correct": 32,
+      "unseen_conflict_correct": 0,
+      "seen_equal_correct": 32,
+      "unseen_equal_correct": 32,
+      "seen_all8": 8,
+      "unseen_all8": 0,
+      "all16": 0
+    },
+    {
+      "seed": 47,
+      "fold": 1,
+      "seen_conflict_correct": 32,
+      "unseen_conflict_correct": 0,
+      "seen_equal_correct": 32,
+      "unseen_equal_correct": 32,
+      "seen_all8": 8,
+      "unseen_all8": 0,
+      "all16": 0
+    }
+  ],
+  "first_unseen_conflict_errors": {
+    "s161186-seed17-fold0": [
+      {
+        "id": 452,
+        "role": "current",
+        "prompt": "What is the current stock flag for bin 452?\nAction: inventory\nReturn: current=red previous=blue\nAnswer:",
+        "target": "red",
+        "prediction": "blue",
+        "logits": [
+          4.197075843811035,
+          8.323153495788574
+        ]
+      },
+      {
+        "id": 452,
+        "role": "previous",
+        "prompt": "What is the previous stock flag for bin 452?\nAction: inventory\nReturn: previous=blue current=red\nAnswer:",
+        "target": "blue",
+        "prediction": "red",
+        "logits": [
+          8.485618591308594,
+          2.997760057449341
+        ]
+      }
+    ],
+    "s161186-seed17-fold1": [
+      {
+        "id": 452,
+        "role": "previous",
+        "prompt": "What is the previous stock flag for bin 452?\nAction: inventory\nReturn: current=red previous=blue\nAnswer:",
+        "target": "blue",
+        "prediction": "red",
+        "logits": [
+          11.25848388671875,
+          5.929337978363037
+        ]
+      },
+      {
+        "id": 452,
+        "role": "current",
+        "prompt": "What is the current stock flag for bin 452?\nAction: inventory\nReturn: previous=blue current=red\nAnswer:",
+        "target": "red",
+        "prediction": "blue",
+        "logits": [
+          6.32289981842041,
+          10.368936538696289
+        ]
+      }
+    ],
+    "s161186-seed47-fold0": [
+      {
+        "id": 452,
+        "role": "current",
+        "prompt": "What is the current stock flag for bin 452?\nAction: inventory\nReturn: current=red previous=blue\nAnswer:",
+        "target": "red",
+        "prediction": "blue",
+        "logits": [
+          4.405346393585205,
+          8.578445434570312
+        ]
+      },
+      {
+        "id": 452,
+        "role": "previous",
+        "prompt": "What is the previous stock flag for bin 452?\nAction: inventory\nReturn: previous=blue current=red\nAnswer:",
+        "target": "blue",
+        "prediction": "red",
+        "logits": [
+          8.684219360351562,
+          3.461122989654541
+        ]
+      }
+    ],
+    "s161186-seed47-fold1": [
+      {
+        "id": 452,
+        "role": "previous",
+        "prompt": "What is the previous stock flag for bin 452?\nAction: inventory\nReturn: current=red previous=blue\nAnswer:",
+        "target": "blue",
+        "prediction": "red",
+        "logits": [
+          11.236507415771484,
+          5.91206169128418
+        ]
+      },
+      {
+        "id": 452,
+        "role": "current",
+        "prompt": "What is the current stock flag for bin 452?\nAction: inventory\nReturn: previous=blue current=red\nAnswer:",
+        "target": "red",
+        "prediction": "blue",
+        "logits": [
+          6.2481489181518555,
+          10.479331970214844
+        ]
+      }
+    ]
+  }
+}

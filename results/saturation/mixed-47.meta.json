@@ -1,0 +1,31 @@
+{
+  "seed": 47,
+  "stage": 161186,
+  "revision": "3d565f20402b1ad7cae8d4dc046161666e15926b",
+  "train_replay": {
+    "steps": 128,
+    "max_abs_loss_delta": 0.0,
+    "reference_sha256": "7c630f808dc5067dfb4bf14937de9d40106054b3fd531ca1561e8e6a5f66e8e3"
+  },
+  "device": "cpu",
+  "threads": 2,
+  "vocab": 100352,
+  "color_ids": {
+    "red": 2579,
+    "blue": 6437,
+    "green": 6307,
+    "yellow": 14071
+  },
+  "native_max_abs_delta": {
+    "familiar": 1.33514404296875e-05,
+    "question": 1.049041748046875e-05,
+    "schema": 1.239776611328125e-05,
+    "palette": 1.1444091796875e-05,
+    "masked": 1.0013580322265625e-05
+  },
+  "unique_cached": 1168,
+  "cache_s": 355.65016442904016,
+  "fit_and_score_s": 87.26723174698418,
+  "rss_kib": 2055392,
+  "raw_sha256": "c860bba6d7412147b6dfd3dd83480ad807690227223388cfd516d4696c1d9a32"
+}

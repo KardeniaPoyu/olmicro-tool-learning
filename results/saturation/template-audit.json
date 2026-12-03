@@ -1,0 +1,406 @@
+{
+  "stage": 161186,
+  "train_ids": 128,
+  "test_ids": 32,
+  "train_test_id_overlap": 0,
+  "normalization": "Replace only the question's bin number with <BIN> in the full answer prompt.",
+  "baseline": "Look up the corresponding training label. On an unseen previous question, try the identical current question, leaving its tool and return unchanged.",
+  "runs": [
+    {
+      "arm": "current-only",
+      "seed": 17,
+      "update": 128,
+      "source_sha256": "0d87af12f7900a42a2ec49a4c90ef68520d63d6017d227ef64b8218b8f261b76",
+      "train": {
+        "answer_examples": 1024,
+        "distinct_raw": 256,
+        "distinct_keys": 16,
+        "examples_per_key_range": [
+          64,
+          64
+        ],
+        "contradictory_keys": 0,
+        "target_counts": {
+          "red": 512,
+          "blue": 512
+        }
+      },
+      "test": {
+        "boxes": 32,
+        "worlds": 512,
+        "distinct_raw": 512,
+        "distinct_keys": 32,
+        "examples_per_key_range": [
+          16,
+          16
+        ],
+        "target_counts": {
+          "red": 256,
+          "blue": 256
+        },
+        "contradictory_keys": 0,
+        "raw_train_overlap": 0,
+        "normalized_keys_in_train": 16,
+        "keys_with_different_model_answers_across_boxes": 0
+      },
+      "lookup_path": {
+        "exact": 256,
+        "previous_as_current": 256
+      },
+      "by_condition": {
+        "conflict_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "conflict_previous": {
+          "lookup_correct": 0,
+          "model_correct": 0,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_previous": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        }
+      },
+      "all16_boxes": {
+        "lookup_correct": 0,
+        "model_correct": 0,
+        "lookup_matches_model": 32
+      },
+      "worlds": {
+        "lookup_correct": 384,
+        "model_correct": 384,
+        "lookup_matches_model": 512
+      },
+      "first_model_errors": [
+        {
+          "id": 511,
+          "prompt": "What is the previous shipment flag for bin 511?\nAction: dispatch\nReturn: current=red previous=blue\nAnswer:",
+          "parsed_gold": "blue",
+          "lookup_prediction": "red",
+          "model_prediction": "red",
+          "logits_red_blue": [
+            10.1961669921875,
+            7.252563953399658
+          ]
+        },
+        {
+          "id": 511,
+          "prompt": "What is the previous shipment flag for bin 511?\nAction: dispatch\nReturn: previous=blue current=red\nAnswer:",
+          "parsed_gold": "blue",
+          "lookup_prediction": "red",
+          "model_prediction": "red",
+          "logits_red_blue": [
+            8.99570083618164,
+            4.958640098571777
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "current-only",
+      "seed": 47,
+      "update": 128,
+      "source_sha256": "943d0799389a02b7fb46fc0c7d00561f3b5fe418c5b9d8a51840f71ccd859b5a",
+      "train": {
+        "answer_examples": 1024,
+        "distinct_raw": 256,
+        "distinct_keys": 16,
+        "examples_per_key_range": [
+          64,
+          64
+        ],
+        "contradictory_keys": 0,
+        "target_counts": {
+          "red": 512,
+          "blue": 512
+        }
+      },
+      "test": {
+        "boxes": 32,
+        "worlds": 512,
+        "distinct_raw": 512,
+        "distinct_keys": 32,
+        "examples_per_key_range": [
+          16,
+          16
+        ],
+        "target_counts": {
+          "red": 256,
+          "blue": 256
+        },
+        "contradictory_keys": 0,
+        "raw_train_overlap": 0,
+        "normalized_keys_in_train": 16,
+        "keys_with_different_model_answers_across_boxes": 0
+      },
+      "lookup_path": {
+        "exact": 256,
+        "previous_as_current": 256
+      },
+      "by_condition": {
+        "conflict_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "conflict_previous": {
+          "lookup_correct": 0,
+          "model_correct": 0,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_previous": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        }
+      },
+      "all16_boxes": {
+        "lookup_correct": 0,
+        "model_correct": 0,
+        "lookup_matches_model": 32
+      },
+      "worlds": {
+        "lookup_correct": 384,
+        "model_correct": 384,
+        "lookup_matches_model": 512
+      },
+      "first_model_errors": [
+        {
+          "id": 511,
+          "prompt": "What is the previous shipment flag for bin 511?\nAction: dispatch\nReturn: current=red previous=blue\nAnswer:",
+          "parsed_gold": "blue",
+          "lookup_prediction": "red",
+          "model_prediction": "red",
+          "logits_red_blue": [
+            10.348222732543945,
+            6.904168128967285
+          ]
+        },
+        {
+          "id": 511,
+          "prompt": "What is the previous shipment flag for bin 511?\nAction: dispatch\nReturn: previous=blue current=red\nAnswer:",
+          "parsed_gold": "blue",
+          "lookup_prediction": "red",
+          "model_prediction": "red",
+          "logits_red_blue": [
+            8.842212677001953,
+            4.4241862297058105
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "mixed",
+      "seed": 17,
+      "update": 128,
+      "source_sha256": "72785e97be6217d2288fbdf17be75b2ded96866667f6b6530125a702cbed64d0",
+      "train": {
+        "answer_examples": 1024,
+        "distinct_raw": 482,
+        "distinct_keys": 32,
+        "examples_per_key_range": [
+          24,
+          40
+        ],
+        "contradictory_keys": 0,
+        "target_counts": {
+          "blue": 512,
+          "red": 512
+        }
+      },
+      "test": {
+        "boxes": 32,
+        "worlds": 512,
+        "distinct_raw": 512,
+        "distinct_keys": 32,
+        "examples_per_key_range": [
+          16,
+          16
+        ],
+        "target_counts": {
+          "red": 256,
+          "blue": 256
+        },
+        "contradictory_keys": 0,
+        "raw_train_overlap": 0,
+        "normalized_keys_in_train": 32,
+        "keys_with_different_model_answers_across_boxes": 0
+      },
+      "lookup_path": {
+        "exact": 512
+      },
+      "by_condition": {
+        "conflict_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "conflict_previous": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_previous": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        }
+      },
+      "all16_boxes": {
+        "lookup_correct": 32,
+        "model_correct": 32,
+        "lookup_matches_model": 32
+      },
+      "worlds": {
+        "lookup_correct": 512,
+        "model_correct": 512,
+        "lookup_matches_model": 512
+      },
+      "first_model_errors": []
+    },
+    {
+      "arm": "mixed",
+      "seed": 47,
+      "update": 128,
+      "source_sha256": "f92ca2a164d55e2c422afb4aa8fdcd2104f7b1eef5c656ec468e2dc6232e1257",
+      "train": {
+        "answer_examples": 1024,
+        "distinct_raw": 502,
+        "distinct_keys": 32,
+        "examples_per_key_range": [
+          26,
+          38
+        ],
+        "contradictory_keys": 0,
+        "target_counts": {
+          "red": 512,
+          "blue": 512
+        }
+      },
+      "test": {
+        "boxes": 32,
+        "worlds": 512,
+        "distinct_raw": 512,
+        "distinct_keys": 32,
+        "examples_per_key_range": [
+          16,
+          16
+        ],
+        "target_counts": {
+          "red": 256,
+          "blue": 256
+        },
+        "contradictory_keys": 0,
+        "raw_train_overlap": 0,
+        "normalized_keys_in_train": 32,
+        "keys_with_different_model_answers_across_boxes": 0
+      },
+      "lookup_path": {
+        "exact": 512
+      },
+      "by_condition": {
+        "conflict_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "conflict_previous": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_current": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        },
+        "agreement_previous": {
+          "lookup_correct": 128,
+          "model_correct": 128,
+          "lookup_matches_model": 128,
+          "worlds": 128
+        }
+      },
+      "all16_boxes": {
+        "lookup_correct": 32,
+        "model_correct": 32,
+        "lookup_matches_model": 32
+      },
+      "worlds": {
+        "lookup_correct": 512,
+        "model_correct": 512,
+        "lookup_matches_model": 512
+      },
+      "first_model_errors": []
+    }
+  ],
+  "main_task": {
+    "overlap": {
+      "familiar": {
+        "action_keys": 2,
+        "seen_action_keys": 2,
+        "oracle_answer_keys": 16,
+        "seen_oracle_answer_keys": 16
+      },
+      "question": {
+        "action_keys": 2,
+        "seen_action_keys": 0,
+        "oracle_answer_keys": 16,
+        "seen_oracle_answer_keys": 0
+      },
+      "schema": {
+        "action_keys": 2,
+        "seen_action_keys": 2,
+        "oracle_answer_keys": 16,
+        "seen_oracle_answer_keys": 0
+      }
+    },
+    "familiar_joint_label_lookup": {
+      "pairs": 32,
+      "route_ok": 32,
+      "direct": 0,
+      "wrong_tool": 0,
+      "strict_pair": 32,
+      "oracle_pair": 32,
+      "binding4_oracle": 32,
+      "binding4_strict": 32,
+      "masked_world_hits": 32,
+      "e2e_world_hits": 64,
+      "oracle_world_hits": 64,
+      "oracle_first_copy_hits": 48
+    }
+  }
+}

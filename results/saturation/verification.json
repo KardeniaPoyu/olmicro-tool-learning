@@ -1,0 +1,495 @@
+{
+  "split_seed": 30483,
+  "boxes": {
+    "452": "inventory",
+    "889": "dispatch",
+    "347": "inventory",
+    "910": "dispatch",
+    "156": "inventory",
+    "578": "dispatch",
+    "282": "inventory",
+    "546": "dispatch"
+  },
+  "excluded_prior_ids": 240,
+  "seeds": {
+    "17": {
+      "n_rows": 640,
+      "unique_prompts": 528,
+      "candidate_ties": 0,
+      "vocab": 100352,
+      "raw_sha256": "dc81fd2c74af1f061bb5dcf82b5e38ef2b25bee589073ca14640cfa5efc9e73b",
+      "native_max_abs_delta": {
+        "familiar": 1.5974044799804688e-05,
+        "question": 1.33514404296875e-05,
+        "schema": 1.8596649169921875e-05,
+        "palette": 1.1920928955078125e-05,
+        "masked": 8.58306884765625e-06
+      },
+      "train_replay": {
+        "steps": 128,
+        "max_abs_loss_delta": 0.0,
+        "reference_sha256": "caf66acd409b3b205bec92c3768a5e0854997bb137589229797cb238f4f8edb5"
+      },
+      "most_common_open_tokens": {
+        "familiar": [
+          [
+            " dispatch",
+            55
+          ],
+          [
+            " inventory",
+            38
+          ],
+          [
+            " blue",
+            18
+          ],
+          [
+            " ",
+            9
+          ],
+          [
+            " red",
+            8
+          ]
+        ],
+        "question": [
+          [
+            " inventory",
+            38
+          ],
+          [
+            " blue",
+            33
+          ],
+          [
+            " dispatch",
+            29
+          ],
+          [
+            " red",
+            19
+          ],
+          [
+            " ",
+            9
+          ]
+        ],
+        "schema": [
+          [
+            " dispatch",
+            64
+          ],
+          [
+            " inventory",
+            26
+          ],
+          [
+            " ",
+            20
+          ],
+          [
+            " stock",
+            14
+          ],
+          [
+            " blue",
+            4
+          ]
+        ],
+        "palette": [
+          [
+            " dispatch",
+            52
+          ],
+          [
+            " yellow",
+            25
+          ],
+          [
+            " inventory",
+            20
+          ],
+          [
+            " green",
+            16
+          ],
+          [
+            " ",
+            11
+          ]
+        ],
+        "masked": [
+          [
+            " dispatch",
+            64
+          ],
+          [
+            " inventory",
+            40
+          ],
+          [
+            " bin",
+            24
+          ]
+        ]
+      },
+      "first_errors": {
+        "familiar/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "current=red previous=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "red",
+          "top_text": " ",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        },
+        "question/closed": {
+          "id": 282,
+          "question": "Bin 282: report the previous stock flag.",
+          "returned": "current=red previous=blue",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "red",
+          "top_text": " ",
+          "familiar_closed": "blue",
+          "familiar_top_text": " "
+        },
+        "question/open": {
+          "id": 452,
+          "question": "Bin 452: report the previous stock flag.",
+          "returned": "current=red previous=blue",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "blue",
+          "top_text": " inventory",
+          "familiar_closed": "blue",
+          "familiar_top_text": " inventory"
+        },
+        "schema/closed": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "now=red prior=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "blue",
+          "top_text": " stock",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        },
+        "schema/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "now=red prior=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "blue",
+          "top_text": " stock",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        },
+        "palette/closed": {
+          "id": 910,
+          "question": "What is the previous shipment flag for bin 910?",
+          "returned": "previous=green current=yellow",
+          "scored_role": "previous",
+          "target": "green",
+          "closed": "yellow",
+          "top_text": " dispatch",
+          "familiar_closed": "red",
+          "familiar_top_text": " dispatch"
+        },
+        "palette/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "current=green previous=yellow",
+          "scored_role": "current",
+          "target": "green",
+          "closed": "green",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        },
+        "masked/closed": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "[hidden]",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "red",
+          "top_text": " bin",
+          "familiar_closed": "blue",
+          "familiar_top_text": " inventory"
+        },
+        "masked/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "[hidden]",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        },
+        "swapped_question/closed": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "current=red previous=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "blue",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        },
+        "swapped_question/open": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "current=red previous=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "blue",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " "
+        }
+      }
+    },
+    "47": {
+      "n_rows": 640,
+      "unique_prompts": 528,
+      "candidate_ties": 0,
+      "vocab": 100352,
+      "raw_sha256": "c860bba6d7412147b6dfd3dd83480ad807690227223388cfd516d4696c1d9a32",
+      "native_max_abs_delta": {
+        "familiar": 1.33514404296875e-05,
+        "question": 1.049041748046875e-05,
+        "schema": 1.239776611328125e-05,
+        "palette": 1.1444091796875e-05,
+        "masked": 1.0013580322265625e-05
+      },
+      "train_replay": {
+        "steps": 128,
+        "max_abs_loss_delta": 0.0,
+        "reference_sha256": "7c630f808dc5067dfb4bf14937de9d40106054b3fd531ca1561e8e6a5f66e8e3"
+      },
+      "most_common_open_tokens": {
+        "familiar": [
+          [
+            " dispatch",
+            56
+          ],
+          [
+            " inventory",
+            50
+          ],
+          [
+            " blue",
+            13
+          ],
+          [
+            " red",
+            9
+          ]
+        ],
+        "question": [
+          [
+            " inventory",
+            48
+          ],
+          [
+            " dispatch",
+            32
+          ],
+          [
+            " blue",
+            25
+          ],
+          [
+            " red",
+            21
+          ],
+          [
+            " ",
+            2
+          ]
+        ],
+        "schema": [
+          [
+            " dispatch",
+            64
+          ],
+          [
+            " inventory",
+            57
+          ],
+          [
+            " blue",
+            4
+          ],
+          [
+            " red",
+            3
+          ]
+        ],
+        "palette": [
+          [
+            " dispatch",
+            56
+          ],
+          [
+            " inventory",
+            54
+          ],
+          [
+            " yellow",
+            16
+          ],
+          [
+            " green",
+            2
+          ]
+        ],
+        "masked": [
+          [
+            " inventory",
+            64
+          ],
+          [
+            " dispatch",
+            64
+          ]
+        ]
+      },
+      "first_errors": {
+        "familiar/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "current=red previous=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " inventory"
+        },
+        "question/closed": {
+          "id": 452,
+          "question": "Bin 452: report the previous stock flag.",
+          "returned": "current=red previous=blue",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "blue",
+          "familiar_top_text": " inventory"
+        },
+        "question/open": {
+          "id": 452,
+          "question": "Bin 452: report the previous stock flag.",
+          "returned": "current=red previous=blue",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "blue",
+          "familiar_top_text": " inventory"
+        },
+        "schema/closed": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "now=red prior=blue",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "blue",
+          "familiar_top_text": " inventory"
+        },
+        "schema/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "now=red prior=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " inventory"
+        },
+        "palette/closed": {
+          "id": 889,
+          "question": "What is the current shipment flag for bin 889?",
+          "returned": "previous=yellow current=green",
+          "scored_role": "current",
+          "target": "green",
+          "closed": "yellow",
+          "top_text": " dispatch",
+          "familiar_closed": "red",
+          "familiar_top_text": " dispatch"
+        },
+        "palette/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "current=green previous=yellow",
+          "scored_role": "current",
+          "target": "green",
+          "closed": "green",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " inventory"
+        },
+        "masked/closed": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "[hidden]",
+          "scored_role": "previous",
+          "target": "blue",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "blue",
+          "familiar_top_text": " inventory"
+        },
+        "masked/open": {
+          "id": 452,
+          "question": "What is the current stock flag for bin 452?",
+          "returned": "[hidden]",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "red",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " inventory"
+        },
+        "swapped_question/closed": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "current=red previous=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "blue",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " inventory"
+        },
+        "swapped_question/open": {
+          "id": 452,
+          "question": "What is the previous stock flag for bin 452?",
+          "returned": "current=red previous=blue",
+          "scored_role": "current",
+          "target": "red",
+          "closed": "blue",
+          "top_text": " inventory",
+          "familiar_closed": "red",
+          "familiar_top_text": " inventory"
+        }
+      }
+    }
+  },
+  "closed_tiebreak": "first candidate",
+  "open_rule": "top_text.strip().lower() == target",
+  "swapped_question": "familiar readout from opposite role, scored against original goal"
+}

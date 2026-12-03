@@ -6,7 +6,7 @@ A CPU experiment on **how quickly the same pretrained language model learns to c
 
 <!-- measured:start -->
 
-**Measured result.** Removing the action loss reduced the early checkpoint’s mean oracle-pair success over the first 64 updates by 5.34 percentage points. At the late checkpoint, the numbers of boxes passing all 16 conditions under two matched training orders were 0 and 0 with a current-only target and 32 and 32 with mixed current/previous targets (32 boxes per order).
+**Scope of the perfect score.** The late mixed-supervision checkpoint passed all 16 tests on 32 new bin IDs under two training orders. It received the correct tool and selected from two colors. Removing only the bin number reduced the 512 prompts to 32 distinct strings. The training set covered all 32, and a training-label lookup reproduced every model choice. On eight further bin IDs, both runs again scored 128/128 with two color candidates. The first unconstrained token was the correct color in 26/128 and 22/128 cases. When half of the tool/order/requested-field combinations were held out of training, all four late-checkpoint runs scored 32/32 on seen conflict cases and 0/32 on unseen conflict cases. In the separate three-stage comparison, removing the action loss reduced early-checkpoint mean oracle-pair success over the first 64 updates by 5.34 percentage points. [Saturation audit and transfer results (Chinese)](docs/saturation.md)
 
 <!-- measured:end -->
 
@@ -44,3 +44,5 @@ The raw compressed JSONL records, candidate logits, training orders, per-step lo
 See the [Chinese README](README.md) for the metric dictionary, standalone plotting and environment details. This project uses the [Apache License 2.0](LICENSE).
 
 The follow-up changes a single question word from current to previous while fixing the returned string. It compares a current-only training target with an equal-budget mix of the two targets. Thirty-two additional held-out boxes test opposite **and** equal field values, so simply inverting the current color for a history question can be falsified. [Role-switch results](results/roles/summary.csv) · [Agreement control](docs/agreement-control.md)
+
+Run `python3 template_audit.py`, `python3 score_saturation.py --out results/saturation` and `python3 composition.py analyze --out results/composition` to audit the released predictions with the standard library. To replay the lexical and decoding controls on CPU, run `./cpu.sh saturation.py --out replay/saturation`, then point the scorer at that directory. [Composition and reproduction details](docs/saturation.md)

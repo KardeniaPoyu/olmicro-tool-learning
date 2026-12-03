@@ -6,7 +6,7 @@
 
 <!-- measured:start -->
 
-**实测结果。** 早期检查点在前 64 次更新中去掉选工具损失，读值曲线的平均通过率低了 5.34 个百分点。晚期检查点上，用同一回包分别问当前和之前，等预算混合监督使通过全部 16 项的箱号数从 0/32 增至 32/32，两种训练顺序的结果一致。
+**满分的适用范围。** 晚期模型在 32 个新箱号上通过全部 16 项时，正确工具已经给定，答案只从红蓝中选。512 条提示去掉箱号后，只有 32 种；混合监督见过全部 32 种。只用训练标签查表就能逐项重现模型的选择。在另外 8 个新箱号上，两个训练顺序的红蓝二选一都为 128/128；同一位置的全词表首选直接给出正确颜色的分别只有 26/128 和 22/128。进一步从训练中扣下一半“工具、字段位置、所问字段”组合，四条晚期轨迹在异色回包上均为已见 32/32、未见 0/32。跨预训练阶段的原实验测到了这种有限词汇下的学习曲线。早期检查点去掉选工具损失后，前 64 次更新的读值平均通过率低了 5.34 个百分点。[高分复核与迁移实测](docs/saturation.md)
 
 <!-- measured:end -->
 
@@ -83,6 +83,28 @@ python3 roles.py analyze --out results/roles
 diff results/roles/summary.csv replay/roles/summary.csv
 ```
 
+## 复核满分、迁移与未见组合
+
+先用 Python 标准库从存档逐题复算。第一条命令还原原训练提示并测量重叠，第二条重算新问法、字段名、颜色和全词表首 token，第三条重算有意扣下训练组合的对照。
+
+```bash
+python3 template_audit.py
+python3 score_saturation.py --out results/saturation
+python3 composition.py analyze --out results/composition
+```
+
+取得官方权重后，可运行以下命令重演两个对照。
+
+```bash
+./cpu.sh saturation.py --out replay/saturation
+python3 score_saturation.py --out replay/saturation
+diff results/saturation/summary.csv replay/saturation/summary.csv
+./cpu.sh composition.py run --out replay/composition
+diff results/composition/summary.csv replay/composition/summary.csv
+```
+
+[满分复核的测前约定](docs/saturation-protocol.md) · [查表匹配明细](results/saturation/template-audit.json) · [结果与复跑命令](docs/saturation.md)
+
 ## 重画图与离线文章
 
 ```bash
@@ -92,7 +114,7 @@ MPLCONFIGDIR="$PWD/.cache/mpl" .cache/plotvenv/bin/python plot.py --out results
 .venv/bin/python render_article.py
 ```
 
-[第一幅图](results/reading-curves.png) 显示在正确工具已给定时，通过同题换值的速度。[第二幅图](results/format-transfer.png) 显示训练到第 32 次更新后，改写问题或更换字段名的表现。图中的跨顺序范围描述相同训练集的三种顺序。实验单位和外推边界见[研究记录](docs/research-note.md)。
+[第一幅图](results/reading-curves.png) 显示在正确工具已给定时，通过同题换值的速度。[第二幅图](results/format-transfer.png) 显示训练到第 32 次更新后，改写问题或更换字段名的表现。这两幅图的跨顺序范围描述相同训练集的三种顺序。[第三幅图](results/composition/learning-curves.png) 单独画出两个镜像划分中已见与未见组合的训练曲线，每折两种顺序。实验单位和外推边界见[研究记录](docs/research-note.md)。
 
 原项目代码、合成数据及文档使用 [Apache License 2.0](LICENSE)。权重和第三方软件从各自发布者获取，见 [NOTICE](NOTICE)。
 
