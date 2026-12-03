@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "stage": 161186,
+  "boxes": 32,
+  "heldout_seed": 22703,
+  "novel_against_prior_boxes": 208,
+  "matched_input_sha256": {
+    "17": "cb66f55227a9c44c31b57939bcd6b7e53dedf9a766ef710b978c339e0f2cce37",
+    "47": "db7968c3a9d4a50b0ad6bec848672059e36b2ff810367e04993451432d7d362b"
+  },
+  "raw_sha256": {
+    "current-only-17.jsonl.gz": "0d87af12f7900a42a2ec49a4c90ef68520d63d6017d227ef64b8218b8f261b76",
+    "mixed-17.jsonl.gz": "72785e97be6217d2288fbdf17be75b2ded96866667f6b6530125a702cbed64d0",
+    "current-only-47.jsonl.gz": "943d0799389a02b7fb46fc0c7d00561f3b5fe418c5b9d8a51840f71ccd859b5a",
+    "mixed-47.jsonl.gz": "f92ca2a164d55e2c422afb4aa8fdcd2104f7b1eef5c656ec468e2dc6232e1257"
+  },
+  "rule_baselines": {
+    "read_current": {
+      "boxes": 32,
+      "current4": 32,
+      "previous4": 0,
+      "joint8": 0,
+      "role_flip_pairs": 0,
+      "role_flip_total": 128,
+      "agreement_current4": 32,
+      "agreement_previous4": 32,
+      "all16": 0
+    },
+    "read_requested": {
+      "boxes": 32,
+      "current4": 32,
+      "previous4": 32,
+      "joint8": 32,
+      "role_flip_pairs": 128,
+      "role_flip_total": 128,
+      "agreement_current4": 32,
+      "agreement_previous4": 32,
+      "all16": 32
+    },
+    "invert_current_for_previous": {
+      "boxes": 32,
+      "current4": 32,
+      "previous4": 32,
+      "joint8": 32,
+      "role_flip_pairs": 128,
+      "role_flip_total": 128,
+      "agreement_current4": 32,
+      "agreement_previous4": 0,
+      "all16": 0
+    }
+  },
+  "by_seed": {
+    "17": {
+      "current_only_current4": 32,
+      "joint8_gain": 32,
+      "passes_gate": true
+    },
+    "47": {
+      "current_only_current4": 32,
+      "joint8_gain": 32,
+      "passes_gate": true
+    }
+  },
+  "current_only_vs_main_joint": {
+    "17": {
+      "max_abs_loss_difference": 0.0,
+      "max_abs_weight_change_l2_difference": 0.0
+    },
+    "47": {
+      "max_abs_loss_difference": 0.0,
+      "max_abs_weight_change_l2_difference": 0.0
+    }
+  },
+  "records": 384,
+  "worlds": 6144,
+  "conflict_worlds": 3072,
+  "agreement_worlds": 3072,
+  "passes_gate": true
+}

@@ -1,0 +1,8 @@
+.cache/
+.venv/
+weights/
+source/
+__pycache__/
+*.part
+*.zip
+replay/

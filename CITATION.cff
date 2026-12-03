@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software and its included experiment when reusing the diagnostic."
+title: "Olmicro Tool Learning: matched counterfactual tests of routing and field binding"
+type: software
+authors:
+  - name: "Olmicro Tool Learning contributors"
+version: 0.1.0
+date-released: 2026-12-03
+license: Apache-2.0

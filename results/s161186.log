@@ -1,0 +1,39 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+Loading weights:   0%|          | 0/192 [00:00<?, ?it/s]Loading weights:   1%|          | 1/192 [00:00<00:37,  5.12it/s]Loading weights:  69%|██████▉   | 132/192 [00:00<00:00, 542.83it/s]Loading weights: 100%|██████████| 192/192 [00:00<00:00, 476.02it/s]
+161186: 1088 cached texts in 291.2s, 704 evaluation texts
+stage=161186 seed=17 arm=joint update=0
+stage=161186 seed=17 arm=joint update=8
+stage=161186 seed=17 arm=joint update=16
+stage=161186 seed=17 arm=joint update=32
+stage=161186 seed=17 arm=joint update=64
+stage=161186 seed=17 arm=joint update=128
+stage=161186 seed=17 arm=read update=0
+stage=161186 seed=17 arm=read update=8
+stage=161186 seed=17 arm=read update=16
+stage=161186 seed=17 arm=read update=32
+stage=161186 seed=17 arm=read update=64
+stage=161186 seed=17 arm=read update=128
+stage=161186 seed=47 arm=joint update=0
+stage=161186 seed=47 arm=joint update=8
+stage=161186 seed=47 arm=joint update=16
+stage=161186 seed=47 arm=joint update=32
+stage=161186 seed=47 arm=joint update=64
+stage=161186 seed=47 arm=joint update=128
+stage=161186 seed=47 arm=read update=0
+stage=161186 seed=47 arm=read update=8
+stage=161186 seed=47 arm=read update=16
+stage=161186 seed=47 arm=read update=32
+stage=161186 seed=47 arm=read update=64
+stage=161186 seed=47 arm=read update=128
+stage=161186 seed=83 arm=joint update=0
+stage=161186 seed=83 arm=joint update=8
+stage=161186 seed=83 arm=joint update=16
+stage=161186 seed=83 arm=joint update=32
+stage=161186 seed=83 arm=joint update=64
+stage=161186 seed=83 arm=joint update=128
+stage=161186 seed=83 arm=read update=0
+stage=161186 seed=83 arm=read update=8
+stage=161186 seed=83 arm=read update=16
+stage=161186 seed=83 arm=read update=32
+stage=161186 seed=83 arm=read update=64
+stage=161186 seed=83 arm=read update=128

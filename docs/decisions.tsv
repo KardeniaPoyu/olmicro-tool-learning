@@ -1,0 +1,10 @@
+phase	decision	evidence
+scope	固定三个 Stage 1 检查点，先验定义动作损失与迁移检验；新留出与旧预实验全体箱号互斥。	protocol.md
+positioning	用工具读取的配对学习曲线定位研究方向，不主张首创反事实测试或代理轨迹评估。	related-work.md
+resume	首个检查点六条轨迹完整，后两个阶段从缺失处续跑，每次仅一个低优先级模型进程。	../results/s1000/
+baseline	抄首字段能过16/32个普通题对，但没有通过任何四项角色绑定。独立验收两类分母。	../examples/first.json
+followup	早期主检验收益为负，且基座在24/32个普通题对通过时仍为0/32完整角色绑定；用额外新箱号实测根据问句切换字段及等预算监督。	role-protocol.md
+counterexample	在追加模型运行前加入同色回包。仅凭“问历史就反转当前颜色”能过原八项；十六项完整记录可检验这一替代策略。	agreement-control.md
+result	主实验18条轨迹通过复算。早期阅读损失消融平均为负；同一预训练轨迹在原模板的优势复现，问法改写迁移未过门槛。	../results/verification.json
+result	切换字段的等预算对照达到事先固定的门槛。两个顺序在十六种完整条件下，固定目标均0/32、混合目标均32/32。	../results/roles/verification.json
+release	官方无缓存前向重演两臂各8次更新；最终离线文章在390px和1280px的Chromium中逐格检查108组记录；解包后重建两套结果表。	../results/native-replay.json

@@ -1,0 +1,47 @@
+[
+  {
+    "stage": 1,
+    "step": 1000,
+    "branch": "stage1-step0001000",
+    "revision": "a4efcc69465d60cdc51c7f72353e90e65dee8a5e",
+    "url": "https://huggingface.co/allenai/olmicro-275m-base/tree/a4efcc69465d60cdc51c7f72353e90e65dee8a5e",
+    "files": {
+      "config.json": "7e8eb3261028f6298b3a44afe40e9b368717471837044178f7174b68bb376ad5",
+      "configuration_olmicro.py": "c02d1b5b3c9981464e3e35fe146f297cbf43be3c5406fa7858d645e648bac966",
+      "model.safetensors": "75f774c76828b4f053f9894934654a1eb1c665b906d85839fd6eeca3cdd4a7d6",
+      "modeling_olmicro.py": "52ca5783cbb2e2d0889dc0b09ab3629d83df81fb70b0f0da3d207f28112a06b1",
+      "tokenizer.json": "18e309ad7f9c60037eaf26aca401a96128187cad2bdfa01a508dca7526bf6300",
+      "tokenizer_config.json": "13e92db3ac6c5feb9c35cc4f531fd5740ef28a9c5e1311671812c331550fa068"
+    }
+  },
+  {
+    "stage": 1,
+    "step": 81000,
+    "branch": "stage1-step0081000",
+    "revision": "bba704d4cb1889a68ca89cc97054313df4c48edc",
+    "url": "https://huggingface.co/allenai/olmicro-275m-base/tree/bba704d4cb1889a68ca89cc97054313df4c48edc",
+    "files": {
+      "config.json": "7e8eb3261028f6298b3a44afe40e9b368717471837044178f7174b68bb376ad5",
+      "configuration_olmicro.py": "c02d1b5b3c9981464e3e35fe146f297cbf43be3c5406fa7858d645e648bac966",
+      "model.safetensors": "ec814cdf73e24808d465c7634574e99e54947ab732e3fbb041cab142019e7c71",
+      "modeling_olmicro.py": "52ca5783cbb2e2d0889dc0b09ab3629d83df81fb70b0f0da3d207f28112a06b1",
+      "tokenizer.json": "18e309ad7f9c60037eaf26aca401a96128187cad2bdfa01a508dca7526bf6300",
+      "tokenizer_config.json": "13e92db3ac6c5feb9c35cc4f531fd5740ef28a9c5e1311671812c331550fa068"
+    }
+  },
+  {
+    "stage": 1,
+    "step": 161186,
+    "branch": "stage1-step0161186",
+    "revision": "3d565f20402b1ad7cae8d4dc046161666e15926b",
+    "url": "https://huggingface.co/allenai/olmicro-275m-base/tree/3d565f20402b1ad7cae8d4dc046161666e15926b",
+    "files": {
+      "config.json": "7e8eb3261028f6298b3a44afe40e9b368717471837044178f7174b68bb376ad5",
+      "configuration_olmicro.py": "c02d1b5b3c9981464e3e35fe146f297cbf43be3c5406fa7858d645e648bac966",
+      "model.safetensors": "764853f579292d17f98557a8bfadc5057ac3475e15b72270aee2ce991d60abe2",
+      "modeling_olmicro.py": "52ca5783cbb2e2d0889dc0b09ab3629d83df81fb70b0f0da3d207f28112a06b1",
+      "tokenizer.json": "18e309ad7f9c60037eaf26aca401a96128187cad2bdfa01a508dca7526bf6300",
+      "tokenizer_config.json": "c5faf667f569d8ae1aae97f6b4bf5b83f96505b4a7f26f8d662ba7fe94b39bd4"
+    }
+  }
+]

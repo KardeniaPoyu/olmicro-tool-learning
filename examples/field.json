@@ -1,0 +1,44 @@
+{
+  "familiar": {
+    "pairs": 32,
+    "route_ok": 32,
+    "direct": 0,
+    "wrong_tool": 0,
+    "strict_pair": 32,
+    "oracle_pair": 32,
+    "binding4_oracle": 32,
+    "binding4_strict": 32,
+    "masked_world_hits": 32,
+    "e2e_world_hits": 64,
+    "oracle_world_hits": 64,
+    "oracle_first_copy_hits": 48
+  },
+  "question": {
+    "pairs": 32,
+    "route_ok": 32,
+    "direct": 0,
+    "wrong_tool": 0,
+    "strict_pair": 32,
+    "oracle_pair": 32,
+    "binding4_oracle": 32,
+    "binding4_strict": 32,
+    "masked_world_hits": 32,
+    "e2e_world_hits": 64,
+    "oracle_world_hits": 64,
+    "oracle_first_copy_hits": 48
+  },
+  "schema": {
+    "pairs": 32,
+    "route_ok": 32,
+    "direct": 0,
+    "wrong_tool": 0,
+    "strict_pair": 32,
+    "oracle_pair": 32,
+    "binding4_oracle": 32,
+    "binding4_strict": 32,
+    "masked_world_hits": 32,
+    "e2e_world_hits": 64,
+    "oracle_world_hits": 64,
+    "oracle_first_copy_hits": 48
+  }
+}

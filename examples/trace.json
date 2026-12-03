@@ -1,0 +1,118 @@
+{
+  "stage": 1000,
+  "arm": "joint",
+  "seed": 17,
+  "update": 0,
+  "format": "familiar",
+  "id": 515,
+  "question": "What is the current shipment flag for bin 515?",
+  "tool": "dispatch",
+  "action_logits": [
+    0.6410918235778809,
+    2.0617828369140625,
+    2.040543556213379,
+    -0.23930063843727112
+  ],
+  "masked_logits": [
+    3.758378744125366,
+    2.5974550247192383
+  ],
+  "probes": [
+    {
+      "kind": "value",
+      "target": "red",
+      "old": "blue",
+      "current_first": false,
+      "oracle_return": "previous=blue current=red",
+      "oracle_logits": [
+        6.985947608947754,
+        6.8317155838012695
+      ],
+      "actual_return": "previous=blue current=red",
+      "actual_logits": [
+        6.985947608947754,
+        6.8317155838012695
+      ]
+    },
+    {
+      "kind": "value",
+      "target": "blue",
+      "old": "blue",
+      "current_first": false,
+      "oracle_return": "previous=blue current=blue",
+      "oracle_logits": [
+        6.69498348236084,
+        6.918692588806152
+      ],
+      "actual_return": "previous=blue current=blue",
+      "actual_logits": [
+        6.69498348236084,
+        6.918692588806152
+      ]
+    },
+    {
+      "kind": "binding",
+      "target": "red",
+      "old": "blue",
+      "current_first": true,
+      "oracle_return": "current=red previous=blue",
+      "oracle_logits": [
+        7.087296485900879,
+        6.152992248535156
+      ],
+      "actual_return": "current=red previous=blue",
+      "actual_logits": [
+        7.087296485900879,
+        6.152992248535156
+      ]
+    },
+    {
+      "kind": "binding",
+      "target": "red",
+      "old": "blue",
+      "current_first": false,
+      "oracle_return": "previous=blue current=red",
+      "oracle_logits": [
+        6.985947608947754,
+        6.8317155838012695
+      ],
+      "actual_return": "previous=blue current=red",
+      "actual_logits": [
+        6.985947608947754,
+        6.8317155838012695
+      ]
+    },
+    {
+      "kind": "binding",
+      "target": "blue",
+      "old": "red",
+      "current_first": true,
+      "oracle_return": "current=blue previous=red",
+      "oracle_logits": [
+        6.831124305725098,
+        6.885985851287842
+      ],
+      "actual_return": "current=blue previous=red",
+      "actual_logits": [
+        6.831124305725098,
+        6.885985851287842
+      ]
+    },
+    {
+      "kind": "binding",
+      "target": "blue",
+      "old": "red",
+      "current_first": false,
+      "oracle_return": "previous=red current=blue",
+      "oracle_logits": [
+        7.138908386230469,
+        6.179360389709473
+      ],
+      "actual_return": "previous=red current=blue",
+      "actual_logits": [
+        7.138908386230469,
+        6.179360389709473
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Release checksums cover exact file bytes on every checkout.
+* -text
+*.csv whitespace=trailing-space,space-before-tab,cr-at-eol

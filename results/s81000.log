@@ -1,0 +1,39 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+Loading weights:   0%|          | 0/192 [00:00<?, ?it/s]Loading weights:   1%|          | 1/192 [00:00<02:24,  1.33it/s]Loading weights:  69%|██████▉   | 133/192 [00:00<00:00, 200.08it/s]Loading weights:  99%|█████████▉| 191/192 [00:01<00:00, 220.30it/s]Loading weights: 100%|██████████| 192/192 [00:01<00:00, 172.90it/s]
+81000: 1088 cached texts in 253.1s, 704 evaluation texts
+stage=81000 seed=17 arm=joint update=0
+stage=81000 seed=17 arm=joint update=8
+stage=81000 seed=17 arm=joint update=16
+stage=81000 seed=17 arm=joint update=32
+stage=81000 seed=17 arm=joint update=64
+stage=81000 seed=17 arm=joint update=128
+stage=81000 seed=17 arm=read update=0
+stage=81000 seed=17 arm=read update=8
+stage=81000 seed=17 arm=read update=16
+stage=81000 seed=17 arm=read update=32
+stage=81000 seed=17 arm=read update=64
+stage=81000 seed=17 arm=read update=128
+stage=81000 seed=47 arm=joint update=0
+stage=81000 seed=47 arm=joint update=8
+stage=81000 seed=47 arm=joint update=16
+stage=81000 seed=47 arm=joint update=32
+stage=81000 seed=47 arm=joint update=64
+stage=81000 seed=47 arm=joint update=128
+stage=81000 seed=47 arm=read update=0
+stage=81000 seed=47 arm=read update=8
+stage=81000 seed=47 arm=read update=16
+stage=81000 seed=47 arm=read update=32
+stage=81000 seed=47 arm=read update=64
+stage=81000 seed=47 arm=read update=128
+stage=81000 seed=83 arm=joint update=0
+stage=81000 seed=83 arm=joint update=8
+stage=81000 seed=83 arm=joint update=16
+stage=81000 seed=83 arm=joint update=32
+stage=81000 seed=83 arm=joint update=64
+stage=81000 seed=83 arm=joint update=128
+stage=81000 seed=83 arm=read update=0
+stage=81000 seed=83 arm=read update=8
+stage=81000 seed=83 arm=read update=16
+stage=81000 seed=83 arm=read update=32
+stage=81000 seed=83 arm=read update=64
+stage=81000 seed=83 arm=read update=128

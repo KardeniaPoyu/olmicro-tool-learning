@@ -1,0 +1,83 @@
+{
+  "status": "verified",
+  "trajectories": 18,
+  "observations": 324,
+  "item_rows": 10368,
+  "probes": 62208,
+  "train_boxes": 128,
+  "heldout_boxes": 32,
+  "matched_baseline_boxes_by_stage_and_format": 288,
+  "auc_from_update": 0,
+  "auc_through_update": 64,
+  "raw_sha256": {
+    "s1000/joint-17.jsonl.gz": "2c495d9cc7872353d6219bb5dff06015008cb281c48969048c8027b6f089d6b8",
+    "s1000/joint-47.jsonl.gz": "44631f8b7ca666180e431d37ee3971470e68c577891b37e17fa631e24e7be596",
+    "s1000/joint-83.jsonl.gz": "c172b7869c618e98ec773569c52046f63d557c084449042ef380c730c14b8b7f",
+    "s1000/read-17.jsonl.gz": "d6397be3866024760ed7457d610d6ebd88c9c15492199a45cbf4788bbf4c6464",
+    "s1000/read-47.jsonl.gz": "d67120981f2bd4ded7b84a43fbdd67cb46741f73304d67fd9d80ab8f76bae24c",
+    "s1000/read-83.jsonl.gz": "04de49ab19f1f2c5b0f1cd74ac41e3faa7778c5cbf5d16aa199d058ef7ffd4f9",
+    "s81000/joint-17.jsonl.gz": "5473ca8b0746c7673069a27c04f9c324483fbf113506c071b5d9f70e5344a412",
+    "s81000/joint-47.jsonl.gz": "7f325e6174a8ffcbb8ecbdbd1c2eaf358d78e3e4135c9fc78e861d6ac5c1dd83",
+    "s81000/joint-83.jsonl.gz": "933a80d313a3c41e00f9291853ad3168f8306298c864a2d4116dd8e0edede07a",
+    "s81000/read-17.jsonl.gz": "ed32b4a211bc6ecf244f560bded53565cc30ba0cccf8887377d3537ae1382ed3",
+    "s81000/read-47.jsonl.gz": "11c8aa0a444907659e4963290711de05d6c1116e829f9d68c8a84583fc477821",
+    "s81000/read-83.jsonl.gz": "0207b77e5c3c3a06e03a098b859d6b7f75d60551e05980ec73460f81633ef748",
+    "s161186/joint-17.jsonl.gz": "c6edaa128a7a94fc67f6183f606b177da02cff76f029ef8a0b50e5b189ac0c4b",
+    "s161186/joint-47.jsonl.gz": "2610f93da4d161f529dc15db85a06318e0a71ab62c12eb167608f9721c3c61ef",
+    "s161186/joint-83.jsonl.gz": "cb2e66d867b5df6a1af52a0a8871d449f8e515956f37a7dace01accfa6db9419",
+    "s161186/read-17.jsonl.gz": "8eb79688989823974d95d7bbb87be5d15e5348365ec70e5777ea029aaa083d03",
+    "s161186/read-47.jsonl.gz": "784312a54f43597a4de9836bb501c202b913d13fe89606e05a118765d266d7f2",
+    "s161186/read-83.jsonl.gz": "c61b244a3385a4aff9645b747f866666a5d8b73044ab8544039584e4e9879a40"
+  },
+  "protocol_decisions": {
+    "mechanism": {
+      "mean_early_read_minus_joint": -0.053385416666666664,
+      "mean_early_minus_late_objective_gain": -0.07877604166666667,
+      "by_seed": {
+        "17": {
+          "early_gain": -0.05859375,
+          "early_minus_late_gain": -0.06640625
+        },
+        "47": {
+          "early_gain": -0.05078125,
+          "early_minus_late_gain": -0.076171875
+        },
+        "83": {
+          "early_gain": -0.05078125,
+          "early_minus_late_gain": -0.09375
+        }
+      },
+      "positive_on_both": 0,
+      "passes_gate": false
+    },
+    "transfer_by_format": {
+      "familiar": {
+        "late_minus_early_by_seed": {
+          "17": 12,
+          "47": 16,
+          "83": 11
+        },
+        "passes_gate": true
+      },
+      "question": {
+        "late_minus_early_by_seed": {
+          "17": 7,
+          "47": 11,
+          "83": -2
+        },
+        "passes_gate": false
+      },
+      "schema": {
+        "late_minus_early_by_seed": {
+          "17": 8,
+          "47": 11,
+          "83": 4
+        },
+        "passes_gate": true
+      }
+    },
+    "transfer_all_formats": false
+  },
+  "max_reported_native_error": 2.4318695068359375e-05,
+  "verified_training_updates": 2304
+}

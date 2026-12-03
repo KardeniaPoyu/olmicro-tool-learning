@@ -1,0 +1,108 @@
+{
+  "status": "verified",
+  "stage": 1000,
+  "revision": "a4efcc69465d60cdc51c7f72353e90e65dee8a5e",
+  "weight_sha256": "75f774c76828b4f053f9894934654a1eb1c665b906d85839fd6eeca3cdd4a7d6",
+  "seed": 17,
+  "formats": [
+    "familiar",
+    "question",
+    "schema"
+  ],
+  "heldout_ids": [
+    515,
+    697
+  ],
+  "updates_per_arm": 8,
+  "training_ids": [
+    114,
+    842,
+    800,
+    898,
+    378,
+    861,
+    893,
+    604,
+    897,
+    467,
+    812,
+    174,
+    668,
+    671,
+    491,
+    431,
+    482,
+    194,
+    449,
+    360,
+    611,
+    914,
+    146,
+    461,
+    488,
+    590,
+    777,
+    666,
+    340,
+    537,
+    730,
+    240
+  ],
+  "atol": 0.0003,
+  "rtol": 0.0,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "arms": {
+    "joint": {
+      "update_0": {
+        "item_records": 6,
+        "probe_records": 36,
+        "candidate_vectors": 66,
+        "scalar_logits": 144,
+        "argmax_agreements": 66,
+        "native_forwards": 38,
+        "max_abs_logit_error": 2.5331974029541016e-06
+      },
+      "update_8": {
+        "item_records": 6,
+        "probe_records": 36,
+        "candidate_vectors": 66,
+        "scalar_logits": 144,
+        "argmax_agreements": 66,
+        "native_forwards": 38,
+        "max_abs_logit_error": 2.6226043701171875e-06
+      },
+      "max_abs_loss_error": 4.76837158203125e-07,
+      "parameter_change_l2": [
+        0.9736465811729431,
+        1.0360745191574097
+      ]
+    },
+    "read": {
+      "update_0": {
+        "item_records": 6,
+        "probe_records": 36,
+        "candidate_vectors": 66,
+        "scalar_logits": 144,
+        "argmax_agreements": 66,
+        "native_forwards": 38,
+        "max_abs_logit_error": 2.5331974029541016e-06
+      },
+      "update_8": {
+        "item_records": 6,
+        "probe_records": 36,
+        "candidate_vectors": 66,
+        "scalar_logits": 144,
+        "argmax_agreements": 66,
+        "native_forwards": 38,
+        "max_abs_logit_error": 2.384185791015625e-06
+      },
+      "max_abs_loss_error": 0.0,
+      "parameter_change_l2": [
+        0.8928853869438171,
+        1.0052669048309326
+      ]
+    }
+  },
+  "wall_s": 132.99203884403687
+}
